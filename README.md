@@ -7,7 +7,7 @@
 <p align="center">DM은 하고, 릴스는 안 보고.<br>인스타그램을 메시지 용도로만 쓰게 해 주는 안드로이드 앱입니다.</p>
 
 <p align="center">
-  <a href="https://github.com/KGH-999/oroot/releases/download/v1.0.1/oroot-1.0.1-release.apk"><img src="https://github.com/KGH-999/oroot/raw/main/assets/download-button.svg" width="360" alt="APK 다운로드 · 1.0.1 · 10.4MB"></a>
+  <a href="https://github.com/KGH-999/oroot/releases/download/v1.0.2/oroot-1.0.2-release.apk"><img src="https://github.com/KGH-999/oroot/raw/main/assets/download-button.svg" width="360" alt="APK 다운로드 · 1.0.2 · 10.4MB"></a>
 </p>
 
 <p align="center">버튼을 누르면 바로 받아집니다. 받은 파일을 열어 설치하세요. 막히면 <a href="#설치-방법">설치 방법</a>을 보세요.<br>
@@ -163,7 +163,7 @@
 폰에서 개발자 옵션과 USB 디버깅을 켠 뒤 PC에서 실행합니다.
 
 ```
-adb install oroot-1.0.1-release.apk
+adb install oroot-1.0.2-release.apk
 ```
 
 이미 설치된 오롯을 같은 서명으로 업데이트할 때는 `adb install -r`을 씁니다.
