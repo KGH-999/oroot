@@ -1,0 +1,28 @@
+name: 문제 신고
+description: 오롯이 제대로 동작하지 않을 때 알려 주세요.
+title: "[문제] "
+labels: ["문제"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 어떤 문제가 있나요?
+      description: 무엇을 했을 때 어떻게 되었는지 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 폰 기종과 안드로이드 버전
+      placeholder: 예) 갤럭시 S24, 안드로이드 15
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 오롯 버전
+      description: 폰의 설정 → 애플리케이션 → 오롯 화면에서 볼 수 있습니다.
+      placeholder: 예) 1.0.4
+  - type: markdown
+    attributes:
+      value: 인스타그램 아이디, 비밀번호, 대화 내용 같은 개인정보는 적지 마세요. 여기 적은 글은 누구나 볼 수 있습니다.
